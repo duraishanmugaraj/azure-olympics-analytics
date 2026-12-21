@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title desc">
+<title id="title">Azure Olympics Analytics</title>
+<desc id="desc">Tokyo Olympics data from CSV to Synapse</desc>
+<rect width="960" height="200" rx="20" fill="#0d192a"/>
+<path d="M0 154H960M660 0v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200m32-200v200" stroke="#192b41" fill="none"/>
+<path d="M45 54h38" stroke="#f9c66b" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui, sans-serif">
+  <text x="45" y="108" fill="#f5f8ff" font-size="39" font-weight="700">Azure Olympics Analytics</text>
+  <text x="45" y="145" fill="#afc5df" font-size="20">Tokyo Olympics data from CSV to Synapse</text>
+</g>
+<g fill="none" stroke="#f9c66b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M760 142h110m-100 0v-35h27v35m0 0V79h34v63m0 0v-22h27v22"/><path d="M814 51l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1z"/></g>
+</svg>
